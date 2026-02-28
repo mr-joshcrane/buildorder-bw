@@ -1,0 +1,6 @@
+github.com/icza/gox v0.2.2 h1:8+mKjD836kKz3vFuV94YZ/tG0SaTKeR5nTzMtIx3kl4=
+github.com/icza/gox v0.2.2/go.mod h1:rVecw5Q6POJAWBcXgCZdAtwK/hmoNehxCkAP3sMnOIc=
+github.com/icza/screp v1.13.1 h1:rvrdQN0Dwq1IkdnUhTgvlKlBqJGjswEpZmYFifX12qY=
+github.com/icza/screp v1.13.1/go.mod h1:Klm4ruGbAENK7fCnCGrS57me4tqzfwiRU5pysqqGc2g=
+golang.org/x/text v0.31.0 h1:aC8ghyu4JhP8VojJ2lEHBnochRno1sgL6nEi9WGFGMM=
+golang.org/x/text v0.31.0/go.mod h1:tKRAlv61yKIjGGHX/4tP1LTbc13YSec1pxVEWXzfoeM=
